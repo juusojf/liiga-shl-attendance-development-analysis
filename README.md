@@ -50,7 +50,7 @@ Both leagues indexed to 2000-01 season (= 100).
 
 ## AI Workflow
 This project follows the same AI-native workflow documented in the 
-[Finnish NHL Shooting Analysis](https://github.com/juusojf/analysis-on-finnish-nhlers-shooting-efficiency/blob/main/docs/AI_WORKFLOW.md) project.
+[Finnish NHL Shooting Analysis](https://github.com/juusojf/analysis-on-finnish-nhlers-shooting-efficiency/blob/main/AI_WORKFLOW.md) project.
 
 Key AI contributions in this project:
 - Data collection acceleration: screenshots of season attendance data provided by analyst, summations calculated by AI, random tests for calculations by analyst
