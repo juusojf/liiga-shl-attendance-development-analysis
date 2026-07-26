@@ -50,5 +50,5 @@ Both leagues indexed to 2000-01 season (= 100).
 
 ## Author
 **Juuso Forsman**
-BSc., Information and Service Management at Aalto University
-Incoming MSc. (sep. 2026-), Business Analytics at Aalto University
+- BSc., Information and Service Management at Aalto University
+- Incoming MSc. (sep. 2026-), Business Analytics at Aalto University
