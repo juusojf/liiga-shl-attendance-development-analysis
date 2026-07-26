@@ -15,13 +15,22 @@ their 2000-01 baseline to compare relative growth or decline.
 - Liiga has declined 12% from its baseline
 - SHL recovered more strongly from COVID-19 in relative terms and achieved new average attendance record in season 2025-26 - Liiga's trend on the other hand is opposite to SHL's.
 
+### Notable explanatory context for the findings
+- Liiga has gone up in the number of regular season games as SHL on the other hand has gone lower
+- Liiga lost Jokerit - one of the highest attendance drawing teams - to KHL in 2014 and they have not returned since.
+- Liiga has expanded the total team amount to 16 while SHL has stayed at 14.
+- Sweden has had relegation qualifiers between worst SHL teams and best 2nd division teams in some form throughout the observed period, Liiga on the other hand was closed from 2000-2008 and again from 2013-2024.
+- During the latest closed Liiga era, Liiga expanded to cities that are in the lower end as attendance drawers (Sport, KooKoo, Jukurit)
+
+**For seasonal context, please check the notes in the visualizations**
+
 ## Data
 Data collected manually from official league websites:
 - [Liiga](https://liiga.fi)
 - [SHL](https://shl.se)
 
 Average attendance per game calculated as:
-'total_home_attendance / (teams × home_games_per_team)'
+`total_home_attendance / (teams * home_games_per_team)`
 
 Both leagues indexed to 2000-01 season (= 100).
 
@@ -42,4 +51,4 @@ Both leagues indexed to 2000-01 season (= 100).
 ## Author
 **Juuso Forsman**
 BSc., Information and Service Management at Aalto University
-Incoming (sep. 2026-) MSc., Business Analytics at Aalto University
+Incoming MSc. (sep. 2026-), Business Analytics at Aalto University
