@@ -24,6 +24,10 @@ their 2000-01 baseline to compare relative growth or decline.
 
 **For seasonal context, please check the notes in the visualizations**
 
+## Interactive Visualizations
+- [Attendance Index (2000-01 = 100)](https://juusojf.github.io/liiga-shl-attendance-development-analysis/visualizations/01_attendance_index.html)
+- [Average Attendance per Game](https://juusojf.github.io/liiga-shl-attendance-development-analysis/visualizations/02_absolute_attendance.html)
+
 ## Data
 Data collected manually from official league websites:
 - [Liiga](https://liiga.fi)
