@@ -49,8 +49,8 @@ Both leagues indexed to 2000-01 season (= 100).
 - Blues attendance data incomplete for 2014-15 and 2015-16
 
 ## AI Workflow
-This project follows the same AI-native workflow documented in the 
-[Finnish NHL Shooting Analysis](https://github.com/juusojf/analysis-on-finnish-nhlers-shooting-efficiency/blob/main/AI_WORKFLOW.md) project.
+This project uses the same AI workflows documented in the 
+[Finnish NHL Players: A Zone-Level Shooting Efficiency Analysis](https://github.com/juusojf/analysis-on-finnish-nhlers-shooting-efficiency/blob/main/AI_WORKFLOW.md) project.
 
 Key AI contributions in this project:
 - Data collection acceleration: screenshots of season attendance data provided by analyst, summations calculated by AI, random tests for calculations by analyst
